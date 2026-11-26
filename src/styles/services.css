@@ -1,0 +1,8 @@
+.service-photo { overflow: hidden; }
+.service-photo img { width: 100%; height: 440px; object-fit: cover; transition: transform .7s ease; }
+.service-photo:hover img { transform: scale(1.06); }
+.benefits { list-style: none; padding: 0; margin: 20px 0 28px; }
+.benefits li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px; }
+.benefits svg { margin-top: 6px; flex: none; }
+.page-hero-plain { padding-bottom: 70px; }
+@media (max-width: 575px) { .service-photo img { height: 280px; } }

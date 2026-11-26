@@ -1,0 +1,33 @@
+.shop-controls { display: grid; grid-template-columns: 1fr 240px; gap: 14px; margin-bottom: 20px; }
+@media (max-width: 575px) { .shop-controls { grid-template-columns: 1fr; } }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+.chip { border: 1px solid var(--forest); background: transparent; color: var(--forest); padding: 7px 16px; font-size: .82rem; border-radius: 30px; transition: all .25s; }
+.chip:hover, .chip.active { background: var(--forest); color: var(--gold); }
+
+.product-card { background: var(--white); height: 100%; display: flex; flex-direction: column; transition: box-shadow .3s; }
+.product-card:hover { box-shadow: 0 14px 30px rgba(24,37,31,.14); }
+.product-img { display: block; aspect-ratio: 4 / 5; overflow: hidden; }
+.product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.product-card:hover .product-img img { transform: scale(1.08); }
+.product-body { padding: 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.product-body > .d-flex { margin-top: auto; padding-top: 10px; }
+.product-cat { font-size: .7rem; text-transform: uppercase; letter-spacing: .15em; color: var(--gold-dark); }
+.product-body h3 { font-size: 1.02rem; margin: 0; }
+.product-price { font-weight: 600; color: var(--forest); }
+@media (max-width: 575px) { .product-body { padding: 12px; } .product-body .btn-sm-luxe { padding: 8px 10px; font-size: .72rem; } }
+
+.product-detail { padding-top: 140px; }
+.crumbs { margin-bottom: 24px; font-size: .85rem; color: #666; }
+.crumbs a { color: var(--gold-dark); }
+.detail-main { aspect-ratio: 4 / 4.5; overflow: hidden; background: var(--cream-deep); }
+.detail-main img { width: 100%; height: 100%; object-fit: cover; }
+.thumbs { display: flex; gap: 10px; margin-top: 12px; }
+.thumbs button { width: 80px; height: 80px; padding: 0; border: 2px solid transparent; background: none; opacity: .65; }
+.thumbs button.active { border-color: var(--gold); opacity: 1; }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.detail-title { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.detail-price { font-size: 1.7rem; font-weight: 600; color: var(--forest); margin: 8px 0 16px; }
+.detail-price small { font-size: .75rem; font-weight: 400; color: #777; }
+.detail-label { font-family: var(--sans); font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; }
+.size-btn { min-width: 46px; padding: 8px 12px; border: 1px solid var(--forest); background: transparent; transition: all .2s; }
+.size-btn:hover, .size-btn.active { background: var(--forest); color: var(--gold); }
