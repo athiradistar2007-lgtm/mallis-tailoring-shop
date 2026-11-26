@@ -23,8 +23,6 @@ export const products = [
   P('classic-blue-jeans', 'Classic Blue Jeans', 'Jeans', 1399, '1542272604-787c3835535d', '1541099649105-f69ad21f3246', 'Mid-blue straight jeans with durable stitching and a dependable fit.', WAIST),
   P('dark-slim-jeans', 'Dark Wash Slim Jeans', 'Jeans', 1499, '1541099649105-f69ad21f3246', '1604176354204-9268737828e4', 'Dark indigo slim jeans with a little stretch for comfort.', WAIST),
   P('relaxed-black-jeans', 'Relaxed Black Jeans', 'Jeans', 1349, '1604176354204-9268737828e4', '1542272604-787c3835535d', 'Black relaxed-fit jeans that work with almost any top.', WAIST),
-  P('cotton-kurta', 'Cotton Kurta', "Traditional Men's Wear", 1299, '1583391733956-6c78276477e2', '1610030469983-98e550d6193c', 'A breathable cotton kurta for festivals and family functions.', TOP),
-  P('festive-kurta-set', 'Festive Kurta Set', "Traditional Men's Wear", 2199, '1610030469983-98e550d6193c', '1617627143750-d86bc21e42bb', 'Kurta with matching bottom, elegant for weddings and celebrations.', TOP),
   P('shirt-veshti-set', 'Shirt and Veshti Set', "Traditional Men's Wear", 1899, '1617627143750-d86bc21e42bb', '1583391733956-6c78276477e2', 'A traditional shirt and veshti combination for temple visits and functions.', TOP),
   P('brown-leather-belt', 'Brown Leather Belt', 'Belts', 549, '1624222247344-550fb60583dc', '1553531889-56cc480ac5cb', 'Leather belt in rich brown with a polished buckle.'),
   P('black-formal-belt', 'Black Formal Belt', 'Belts', 599, '1553531889-56cc480ac5cb', '1664286074176-5206ee5dc878', 'A slim black belt to complete formal trousers.'),
